@@ -616,7 +616,7 @@ export default {
         }
         document.title = `${
           this.cwd.replace(/.*\/(?!$)|\//g, "") || "/"
-        } - 文件库`;
+        } - 私人云盘`;
       },
       immediate: true,
     },
